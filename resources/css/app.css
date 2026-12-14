@@ -2,6 +2,11 @@
 
 @import 'tw-animate-css';
 
+@theme {
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif;
+    --font-serif: 'Newsreader', Georgia, serif;
+}
+
 @source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
 @source '../../storage/framework/views/*.php';
 
@@ -62,25 +67,25 @@
 }
 
 :root {
-    --background: oklch(1 0 0);
-    --foreground: oklch(0.145 0 0);
-    --card: oklch(1 0 0);
-    --card-foreground: oklch(0.145 0 0);
+    --background: oklch(0.966 0.009 99);
+    --foreground: oklch(0.233 0.018 160);
+    --card: oklch(0.982 0.006 99);
+    --card-foreground: oklch(0.233 0.018 160);
     --popover: oklch(1 0 0);
     --popover-foreground: oklch(0.145 0 0);
-    --primary: oklch(0.205 0 0);
+    --primary: oklch(0.245 0.05 150);
     --primary-foreground: oklch(0.985 0 0);
-    --secondary: oklch(0.97 0 0);
-    --secondary-foreground: oklch(0.205 0 0);
-    --muted: oklch(0.97 0 0);
-    --muted-foreground: oklch(0.556 0 0);
-    --accent: oklch(0.97 0 0);
-    --accent-foreground: oklch(0.205 0 0);
+    --secondary: oklch(0.935 0.012 99);
+    --secondary-foreground: oklch(0.233 0.018 160);
+    --muted: oklch(0.935 0.012 99);
+    --muted-foreground: oklch(0.445 0.018 155);
+    --accent: oklch(0.935 0.012 99);
+    --accent-foreground: oklch(0.233 0.018 160);
     --destructive: oklch(0.577 0.245 27.325);
     --destructive-foreground: oklch(0.577 0.245 27.325);
-    --border: oklch(0.922 0 0);
-    --input: oklch(0.922 0 0);
-    --ring: oklch(0.87 0 0);
+    --border: oklch(0.868 0.012 99);
+    --input: oklch(0.868 0.012 99);
+    --ring: oklch(0.35 0.05 150);
     --chart-1: oklch(0.646 0.222 41.116);
     --chart-2: oklch(0.6 0.118 184.704);
     --chart-3: oklch(0.398 0.07 227.392);
